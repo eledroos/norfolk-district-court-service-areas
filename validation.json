@@ -1,0 +1,357 @@
+{
+  "municipalities": 28,
+  "court_count": 6,
+  "source_area_m2": 1060457920.3999596,
+  "source_town_overlap_m2": 0.0,
+  "projected_tolerance_m2": 0.0001,
+  "geojson_roundtrip_tolerance_m2": 1.0,
+  "layers": {
+    "dissolve": {
+      "features": 6,
+      "missing_m2": 0.0,
+      "extra_m2": 0.0,
+      "symmetric_difference_m2": 0.0,
+      "pairwise_overlap_m2": 0.0,
+      "by_court": {
+        "Brookline District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 344,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Dedham District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 3030,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Milford District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 324,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Quincy District Court": {
+          "parts": 19,
+          "holes_per_part": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": 15003,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Stoughton District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 1513,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Wrentham District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 1982,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        }
+      }
+    },
+    "shapefile": {
+      "features": 6,
+      "missing_m2": 0.0,
+      "extra_m2": 0.0,
+      "symmetric_difference_m2": 0.0,
+      "pairwise_overlap_m2": 0.0,
+      "by_court": {
+        "Brookline District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 344,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Dedham District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 3030,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Milford District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 324,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Quincy District Court": {
+          "parts": 19,
+          "holes_per_part": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": 15003,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Stoughton District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 1513,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Wrentham District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 1982,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        }
+      }
+    },
+    "geojson": {
+      "features": 6,
+      "missing_m2": 0.0,
+      "extra_m2": 2.414075381846599e-07,
+      "symmetric_difference_m2": 2.414075381846599e-07,
+      "pairwise_overlap_m2": 0.0,
+      "by_court": {
+        "Brookline District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 344,
+          "missing_m2": 4.819818407895131e-06,
+          "extra_m2": 5.121407448005689e-06,
+          "symmetric_difference_m2": 9.94122585590082e-06
+        },
+        "Dedham District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 3030,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Milford District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 324,
+          "missing_m2": 7.025788184050995e-06,
+          "extra_m2": 1.1667768128379696e-05,
+          "symmetric_difference_m2": 1.869355631243069e-05
+        },
+        "Quincy District Court": {
+          "parts": 19,
+          "holes_per_part": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "vertices": 15003,
+          "missing_m2": 1.1653639631928564e-07,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 1.1653639631928564e-07
+        },
+        "Stoughton District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 1513,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        },
+        "Wrentham District Court": {
+          "parts": 1,
+          "holes_per_part": [
+            0
+          ],
+          "vertices": 1982,
+          "missing_m2": 0.0,
+          "extra_m2": 0.0,
+          "symmetric_difference_m2": 0.0
+        }
+      }
+    }
+  },
+  "source": {
+    "archive_url": "https://s3.us-east-1.amazonaws.com/download.massgis.digital.mass.gov/shapefiles/state/townssurvey_shp.zip",
+    "archive_sha256": "fa28c827471a88698ec0bfc7ce11b6957cfbf93f4e1e15c980e8d04410a9537d",
+    "polygon_variants": {
+      "TOWNSSURVEY_POLY": {
+        "statewide_records": 1239,
+        "crs": "EPSG:26986",
+        "fields": {
+          "TOWN": "object",
+          "TOWN_ID": "int64",
+          "TYPE": "object",
+          "COUNTY": "object",
+          "FIPS_STCO": "int64",
+          "FOURCOLOR": "int64",
+          "AREA_ACRES": "float64",
+          "AREA_SQMI": "float64",
+          "ISLAND": "int32",
+          "COASTAL_PO": "object",
+          "SHAPE_Leng": "float64",
+          "SHAPE_Area": "float64"
+        }
+      },
+      "TOWNSSURVEY_POLYM": {
+        "statewide_records": 351,
+        "crs": "EPSG:26986",
+        "fields": {
+          "TOWN": "object",
+          "TOWN_ID": "int64",
+          "TYPE": "object",
+          "COUNTY": "object",
+          "FIPS_STCO": "int64",
+          "FOURCOLOR": "int64",
+          "POP1960": "int64",
+          "POP1970": "int64",
+          "POP1980": "int64",
+          "POP1990": "int64",
+          "POP2000": "int64",
+          "POP2010": "int64",
+          "POP2020": "int64",
+          "POPCH10_20": "int64",
+          "AREA_ACRES": "float64",
+          "AREA_SQMI": "float64",
+          "SHAPE_Leng": "float64",
+          "SHAPE_Area": "float64"
+        }
+      },
+      "TOWNSSURVEY_POLYM_GENCOAST": {
+        "statewide_records": 351,
+        "crs": "EPSG:26986",
+        "fields": {
+          "TOWN": "object",
+          "TOWN_ID": "int64",
+          "TYPE": "object",
+          "COUNTY": "object",
+          "FIPS_STCO": "int64",
+          "FOURCOLOR": "int64",
+          "POP1960": "int64",
+          "POP1970": "int64",
+          "POP1980": "int64",
+          "POP1990": "int64",
+          "POP2000": "int64",
+          "POP2010": "int64",
+          "POP2020": "int64",
+          "POPCH10_20": "int64",
+          "AREA_ACRES": "float64",
+          "AREA_SQMI": "float64",
+          "SHAPE_Leng": "float64",
+          "SHAPE_Area": "float64"
+        }
+      }
+    },
+    "selected_layer": "TOWNSSURVEY_POLYM",
+    "norfolk_piece_count": 50,
+    "norfolk_water_coded_pieces_by_town": {
+      "MILTON": 1,
+      "DEDHAM": 1
+    },
+    "max_town_difference_from_all_singlepart_pieces_m2": 0.0
+  },
+  "court_verification_date": "2026-11-30",
+  "software": {
+    "geopandas": "1.1.1",
+    "shapely": "2.1.2",
+    "geos": "3.13.1",
+    "gdal": "3.10.3"
+  }
+}

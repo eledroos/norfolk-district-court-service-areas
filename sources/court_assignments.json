@@ -1,0 +1,91 @@
+{
+  "verified_on": "2026-11-30",
+  "courts": [
+    {
+      "court_name": "Brookline District Court",
+      "source_url": "https://www.mass.gov/locations/brookline-district-court",
+      "municipalities": [
+        "Brookline"
+      ],
+      "source_html_sha256": "d5381afa48037e4d85535113670809fa1427bd9a53575c5dce0b8fc1ef10709a"
+    },
+    {
+      "court_name": "Dedham District Court",
+      "source_url": "https://www.mass.gov/locations/dedham-district-court",
+      "municipalities": [
+        "Dedham",
+        "Dover",
+        "Medfield",
+        "Needham",
+        "Norwood",
+        "Wellesley",
+        "Westwood"
+      ],
+      "source_html_sha256": "b77053b35a8ba0848eb526881dab25305924d782ea7dda4dc8b693ed665b03df"
+    },
+    {
+      "court_name": "Milford District Court",
+      "source_url": "https://www.mass.gov/locations/milford-district-court",
+      "municipalities": [
+        "Bellingham",
+        "Hopedale",
+        "Mendon",
+        "Milford",
+        "Upton"
+      ],
+      "source_html_sha256": "5468769be39bb077b16e6e78242c657a87652d7f81ea53f3a0ef5e7908a29f59"
+    },
+    {
+      "court_name": "Quincy District Court",
+      "source_url": "https://www.mass.gov/locations/quincy-district-court",
+      "municipalities": [
+        "Braintree",
+        "Cohasset",
+        "Holbrook",
+        "Milton",
+        "Quincy",
+        "Randolph",
+        "Weymouth"
+      ],
+      "source_html_sha256": "4418a745b3af5aa25676d659e778580fa7de2055d3b2e1e437c848430f2fe129"
+    },
+    {
+      "court_name": "Stoughton District Court",
+      "source_url": "https://www.mass.gov/locations/stoughton-district-court",
+      "municipalities": [
+        "Avon",
+        "Canton",
+        "Sharon",
+        "Stoughton"
+      ],
+      "source_html_sha256": "298a4160de2d5060f37f19fe6fa2de93f642862954bc3b65f50ae454eb3adbb5"
+    },
+    {
+      "court_name": "Wrentham District Court",
+      "source_url": "https://www.mass.gov/locations/wrentham-district-court",
+      "municipalities": [
+        "Foxborough",
+        "Franklin",
+        "Medway",
+        "Millis",
+        "Norfolk",
+        "Plainville",
+        "Walpole",
+        "Wrentham"
+      ],
+      "source_html_sha256": "64e5dae2b9a6fc3b2e0400200eba80f6f68132c86a31671e7f0bb7f7db7a5bb0"
+    }
+  ],
+  "corroborating_sources": [
+    {
+      "title": "Courts serving Bellingham",
+      "source_url": "https://www.mass.gov/info-details/courts-serving-bellingham",
+      "source_html_sha256": "589a45b7706f0dbf039c1faf19c79a372a3daac92d9cf063b83ac01645f16b74"
+    },
+    {
+      "title": "General Law - Part III, Title I, Chapter 218, Section 1",
+      "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleI/Chapter218/Section1",
+      "source_html_sha256": "14e8d97a7025b39a6cc241196ca08dc945b81a792899aad727c0e9050f3e12d4"
+    }
+  ]
+}
